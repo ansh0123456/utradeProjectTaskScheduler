@@ -1,0 +1,32 @@
+{
+  "tasks": [
+    {
+      "id": "A",
+      "name": "Compile Core",
+      "priority": 1,
+      "depends_on": [],
+      "duration_ms": 2000
+    },
+    {
+      "id": "B",
+      "name": "Compile Utils",
+      "priority": 2,
+      "depends_on": [],
+      "duration_ms": 1500
+    },
+    {
+      "id": "C",
+      "name": "Run Tests",
+      "priority": 1,
+      "depends_on": ["A", "B"],
+      "duration_ms": 3000
+    },
+    {
+      "id": "D",
+      "name": "Package Build",
+      "priority": 2,
+      "depends_on": ["C"],
+      "duration_ms": 1000
+    }
+  ]
+}

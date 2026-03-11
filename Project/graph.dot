@@ -1,0 +1,7 @@
+digraph TaskGraph {
+    "A";
+    "B";
+    "A" -> "C";
+    "B" -> "C";
+    "C" -> "D";
+}
